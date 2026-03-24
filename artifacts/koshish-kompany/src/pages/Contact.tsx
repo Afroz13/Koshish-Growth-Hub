@@ -66,15 +66,23 @@ export default function Contact() {
   };
 
   return (
-    <div className="w-full bg-slate-50 min-h-screen py-16">
-      <div className="container mx-auto px-4">
-        
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h1 className="text-4xl md:text-5xl font-display font-bold text-slate-900 mb-6">Get in Touch</h1>
-          <p className="text-lg text-slate-600">
+    <div className="w-full bg-slate-50 min-h-screen">
+      {/* Hero */}
+      <section className="relative py-20 text-white overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img src="/contact-bg.png" alt="" className="w-full h-full object-cover object-center" />
+          <div className="absolute inset-0 bg-slate-900/75" />
+        </div>
+        <div className="container mx-auto px-4 text-center relative z-10">
+          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">Get in Touch</h1>
+          <p className="text-lg text-slate-300 max-w-2xl mx-auto">
             Have a question about our services, training programs, or need expert consulting? We're here to help. Reach out to us today.
           </p>
         </div>
+      </section>
+
+      <div className="py-16">
+      <div className="container mx-auto px-4">
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 bg-white rounded-3xl shadow-xl overflow-hidden">
           
@@ -248,6 +256,7 @@ export default function Contact() {
           </div>
         </div>
 
+      </div>
       </div>
     </div>
   );

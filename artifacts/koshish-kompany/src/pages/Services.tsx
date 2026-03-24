@@ -78,8 +78,12 @@ export default function Services() {
   return (
     <div className="w-full pb-24 bg-slate-50">
       {/* Hero */}
-      <section className="bg-primary py-20 text-white">
-        <div className="container mx-auto px-4 text-center">
+      <section className="relative py-20 text-white overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img src="/services-bg.png" alt="" className="w-full h-full object-cover object-center" />
+          <div className="absolute inset-0 bg-primary/80" />
+        </div>
+        <div className="container mx-auto px-4 text-center relative z-10">
           <h1 className="text-4xl md:text-6xl font-display font-bold mb-6">Our Services</h1>
           <p className="text-xl text-primary-foreground/90 max-w-2xl mx-auto">
             Comprehensive consulting across education, career growth, and corporate financial compliance.
