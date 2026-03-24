@@ -56,7 +56,6 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-
       {/* Services Overview */}
       <section className="py-24 bg-slate-50 relative">
         <div className="container mx-auto px-4 sm:px-6">
@@ -96,7 +95,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Why Choose Us */}
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 sm:px-6">
@@ -155,7 +153,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Founder Spotlight */}
       <section className="py-24 bg-slate-900 text-white relative overflow-hidden">
         <div className="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[800px] h-[800px] bg-primary/20 rounded-full blur-3xl"></div>
@@ -173,7 +170,7 @@ export default function Home() {
             </div>
             <div className="md:w-7/12">
               <h2 className="text-accent font-semibold tracking-wider uppercase mb-3">Founder Spotlight</h2>
-              <h3 className="text-4xl lg:text-5xl font-display font-bold mb-4">Afroz</h3>
+              <h3 className="lg:text-5xl font-display font-bold mb-4 text-[46px] text-left text-[#b4ff61] bg-[#f0bdbd00] opacity-[1]">Gaurav Goswami</h3>
               <p className="text-xl text-slate-300 font-medium mb-8">Founder & Lead Consultant</p>
               
               <div className="prose prose-lg prose-invert text-slate-300 mb-8">
@@ -195,7 +192,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* CTA Section */}
       <section className="py-24 bg-primary text-center px-4">
         <div className="container mx-auto max-w-4xl">
