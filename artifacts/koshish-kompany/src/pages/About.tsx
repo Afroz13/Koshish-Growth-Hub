@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Target, Lightbulb, Heart, Shield, Award, Users } from "lucide-react";
+import { Target, Lightbulb, Heart, Shield, Award, Users, FileText } from "lucide-react";
 
 export default function About() {
   return (
