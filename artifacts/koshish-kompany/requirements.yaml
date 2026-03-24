@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For premium page transitions and scroll animations"
+  "react-hook-form": "For robust contact form handling"
+  "@hookform/resolvers": "For zod validation integration"
+  "clsx": "Utility for constructing className strings"
+  "tailwind-merge": "Utility for merging tailwind classes"
+
+images: []
+
+notes:
+  - using generated useSubmitContact mutation from @workspace/api-client-react
+  - wouter for routing
+  - Unsplash stock imagery used for hero sections as this is a marketing website

@@ -4,6 +4,30 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## The Koshish Kompany Website
+
+A professional 5-page corporate website for The Koshish Kompany (Edutech & Consultancy firm).
+
+### Pages
+- **Home** (`/`) — Hero, services overview, founder spotlight, testimonials, CTA
+- **About** (`/about`) — Company story, mission, founder bio, values
+- **Services** (`/services`) — Edutech, Career Training, ITR/GST, Business Consulting
+- **Training Programs** (`/training`) — Job-oriented training, resume coaching, soft skills, internships
+- **Contact** (`/contact`) — Contact form (connected to API), WhatsApp link, virtual offices
+
+### Features
+- Sticky navbar with company triangle logo
+- WhatsApp floating button (bottom right)
+- Contact form connected to `/api/contact` backend endpoint
+- Mobile responsive design
+- Blue & white corporate color theme with gold accents
+- SEO meta tags on all pages
+
+### Assets
+- `/public/logo.jpg` — Triangle TKK company logo
+- `/public/founder.jpg` — Founder photo (Afroz)
+- `/public/logo-illustration.jpg` — Brand illustration
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces

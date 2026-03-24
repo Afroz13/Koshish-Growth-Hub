@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "The Koshish Kompany"
+version = "1.0.0"
+id = "artifacts/koshish-kompany"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18161
+
+[services.development]
+run = "pnpm --filter @workspace/koshish-kompany run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/koshish-kompany", "run", "build" ]
+publicDir = "artifacts/koshish-kompany/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18161"
+BASE_PATH = "/"
